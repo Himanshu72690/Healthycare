@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>HealthyCare — Modern Health & Clinic</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <header>
+    <div class="logo"><span class="highlight">HealthyCare</span></div>
+    <nav id="navbar">
+      <ul>
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="services.html">Services</a></li>
+        <li><a href="doctors.html">Doctors</a></li>
+        <li><a href="resources.html">Resources</a></li>
+        <li><a href="appointment.html">Book Appointment</a></li>
+      </ul>
+    </nav>
+    <a class="btn" href="login.html">Login</a>
+    <div class="menu-toggle" id="menu-toggle">☰</div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div>
+        <h1>Welcome to HealthyCare</h1>
+        <p>Your trusted healthcare platform. Book doctors, explore services, and read trusted resources — all in one place.</p>
+        <a class="btn" href="services.html">Explore Services</a>
+      </div>
+    </section>
+
+    <section class="quick-links">
+      <h2>Quick Links</h2>
+      <div class="grid-3">
+        <div class="card"><h3>Our Services</h3><p>Explore outpatient, diagnostics, and telemedicine services.</p><a href="services.html">Read More →</a></div>
+        <div class="card"><h3>Meet Doctors</h3><p>Browse verified doctors and specialists.</p><a href="doctors.html">View Doctors →</a></div>
+        <div class="card"><h3>Health Articles</h3><p>Stay informed with expert-written health resources.</p><a href="resources.html">Read Articles →</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 HealthyCare — All Rights Reserved
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+<html>
+<head>
+<style>
+body,html {
+  margin:0;
+  padding:0;
+  height:100%;
+  overflow:hidden;
+}
+
+.slideshow {
+  position:fixed;
+  top:0; left:0;
+  width:100%;
+  height:100%;
+  z-index:-1;
+}
+
+.slideshow img {
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  opacity:0;
+  animation: slide 30s infinite;
+}
+
+.slideshow img:nth-child(1){animation-delay:0s;}
+.slideshow img:nth-child(2){animation-delay:5s;}
+.slideshow img:nth-child(3){animation-delay:10s;}
+.slideshow img:nth-child(4){animation-delay:15s;}
+.slideshow img:nth-child(5){animation-delay:20s;}
+.slideshow img:nth-child(6){animation-delay:25s;}
+
+@keyframes slide {
+  0% {opacity:0;}
+  10% {opacity:1;}
+  25% {opacity:1;}
+  35% {opacity:0;}
+  100% {opacity:0;}
+}
+</style>
+</head>
+<body>
+
+<div class="slideshow">
+  <img src="image/background 1.jpg" alt="checkup">
+  <img src="image/backgroud 2.jpg" alt="operation">
+  <img src="image/backgroud 3.jpg" alt="Team">
+  <img src="image/backgroud 4.jpg" alt="Patient checkup">
+
+</div>
+
+<h1 style="color:white;text-align:center;padding-top:50px;">
+  Background Slideshow Example
+</h1>
+
+</body>
+</html>
